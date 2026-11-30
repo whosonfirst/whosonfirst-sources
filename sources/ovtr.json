@@ -1,0 +1,15 @@
+{
+    "description": "Property prefix (for concordances). Overture's Divisions theme is derived largely from OpenStreetMap and published under ODbL, so a record states its Overture identifier and takes no name, point or geometry from Overture.",
+    "edtf:inception": "2026-11-30",
+    "fullname": "Overture Maps Foundation",
+    "id": 9895877104,
+    "key": "id",
+    "license": "https://docs.overturemaps.org/attribution/",
+    "license_type": "ODbL",
+    "name": "overture",
+    "prefix": "ovtr",
+    "url": "https://overturemaps.org",
+    "usage_concordance": 1,
+    "usage_geometry": 0,
+    "usage_property": 0
+}
